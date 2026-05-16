@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Healthcare Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="chat-shell" aria-label="AI Healthcare Chatbot">
+        <header class="chat-header">
+          <div class="chat-title">
+            <div class="chat-badge" aria-hidden="true">AI</div>
+            <div>
+              <div class="chat-name">Healthcare Assistant</div>
+              <div class="chat-subtitle">Personalized guidance • Not medical advice</div>
+            </div>
+          </div>
+          <button class="icon-button" id="clearBtn" type="button" title="Clear chat" aria-label="Clear chat">
+            Clear
+          </button>
+        </header>
+
+        <div class="chat-messages" id="messages" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="message bot">
+            <div class="bubble">
+              Hi — I’m your personalized healthcare assistant. Tell me what you’re experiencing, and I’ll ask a few
+              questions to help narrow things down.
+            </div>
+            <div class="meta">Assistant</div>
+          </div>
+        </div>
+
+        <footer class="chat-input">
+          <form id="chatForm" class="composer" autocomplete="off">
+            <label class="sr-only" for="prompt">Message</label>
+            <textarea
+              id="prompt"
+              class="composer-input"
+              rows="1"
+              placeholder="Message Healthcare Assistant…"
+              aria-label="Type your message"
+            ></textarea>
+            <button id="sendBtn" class="send-button" type="submit" aria-label="Send message">
+              Send
+            </button>
+          </form>
+          <div class="disclaimer">
+            If this is an emergency, call your local emergency number immediately.
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

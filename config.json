@@ -1,0 +1,6 @@
+{
+  "projectName": "AI Healthcare Chatbot",
+  "frontendURL": "http://localhost:5000/",
+  "backendAPIURL": "http://localhost:5000/chat",
+  "port": 5000
+}
